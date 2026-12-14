@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+raw_images/
+raw_backgrounds/
+dataset/
+tools/
+weights/best.pt
+weights/yolo26n.pt

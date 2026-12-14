@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: gradebook-detector
+    runtime: docker
+    plan: free
+    autoDeploy: true
